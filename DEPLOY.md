@@ -8,20 +8,28 @@
 
 ## 1. Push to GitHub
 
-```bash
+**Option A – Use the script (easiest)**
+
+```powershell
 cd d:\linkedinprofiles
-
-# If index.lock exists, close any Git GUI/IDE and run:
-# del .git\index.lock
-
-git add .
-git commit -m "Add LinkedIn dashboard with chatbot"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
+.\push-to-github.ps1
 ```
 
-Create the repo on GitHub first (github.com → New repository), then use its URL in `git remote add`.
+This opens GitHub to create the repo; after you create it, the script pushes your code.
+
+**Option B – Manual**
+
+1. Create a new repository at **https://github.com/new**  
+   - Name: `linkedinprofiles`  
+   - Leave “Add a README” **unchecked**
+
+2. Push:
+
+```powershell
+cd d:\linkedinprofiles
+git remote add origin https://github.com/YOUR_USERNAME/linkedinprofiles.git
+git push -u origin main
+```
 
 ## 2. Deploy on Vercel
 
