@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.venv/
+venv/
+__pycache__/
+
+# Build / cache
+.next/
+out/
+build/
+.pytest_cache/
+
+# Env and secrets (never commit)
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# IDE / OS
+.DS_Store
+*.log
+
+# Vercel
+.vercel
+
+# Profile data (deploy separately, do not push)
+Profiles/
